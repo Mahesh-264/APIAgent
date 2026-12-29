@@ -1,0 +1,43 @@
+{
+  "name": "APIAgent",
+  "mark": "A",
+  "category": "DEVELOPER TOOLS / API GENERATION",
+  "headline": "Go from model to working endpoints.",
+  "description": "Generate a runnable FastAPI CRUD service, JSON examples, documentation and a Postman collection from a simple resource schema.",
+  "input_title": "API definition",
+  "action": "Generate API",
+  "features": [
+    "FastAPI source",
+    "CRUD endpoints",
+    "Postman collection"
+  ],
+  "ai_task": "Review the generated CRUD API and suggest improvements based on requirements, including validation, persistence and error handling. If returning an alternative API implementation, keep it cohesive and include any dependencies and clear local run instructions. Never claim deployment or execution.",
+  "fields": [
+    {
+      "id": "resource",
+      "label": "Resource name",
+      "type": "text",
+      "required": true,
+      "example": "products",
+      "placeholder": "e.g. products"
+    },
+    {
+      "id": "fields",
+      "label": "Fields (name:type)",
+      "type": "textarea",
+      "example": "name:str\nprice:float\nstock:int\nactive:bool",
+      "required": true,
+      "code": true,
+      "rows": 5,
+      "hint": "Supported types: str, int, float, bool. The ID is generated automatically."
+    },
+    {
+      "id": "requirements",
+      "label": "Additional requirements",
+      "type": "textarea",
+      "example": "A product inventory API. Price and stock should be non-negative. Use clear errors and a health endpoint.",
+      "placeholder": "Optional context for Gemini review…",
+      "rows": 4
+    }
+  ]
+}

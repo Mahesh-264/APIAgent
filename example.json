@@ -1,0 +1,5 @@
+{
+  "resource": "products",
+  "fields": "name:str\nprice:float\nstock:int\nactive:bool",
+  "requirements": "A product inventory API. Price and stock should be non-negative. Use clear errors and a health endpoint."
+}

@@ -1,0 +1,4 @@
+name:str
+price:float
+stock:int
+active:bool
